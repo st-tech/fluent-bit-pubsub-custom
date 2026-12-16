@@ -2,7 +2,7 @@ CURRENT=$(shell pwd)
 OSNAME=linux
 ARCHNAME=amd64
 CONTAINER_NAME=fluent-bit-pubsub-custom
-GOLANG_IMAGE=golang:1.26.11
+GOLANG_IMAGE=golang:1.26.12
 
 local-build:
 	go build -buildmode=c-shared -o pubsub.so .
